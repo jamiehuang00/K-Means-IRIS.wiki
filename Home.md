@@ -17,11 +17,11 @@ This will execute the file, pull the error message, and let you browse related S
 
 Supported file types: Python, Node.js, Ruby, Golang, and Java.
 
-Contributing
+**Contributing**
 
-To make a contribution, fork the repo, make your changes and then submit a pull request. If you've discovered a bug or have a feature request, create an issue and tag it appropriately :)
+To make a contribution, submit a pull request.
 
-Technologies
+**Technologies**
 
 Rebound is written in Python and built on Urwid. Beautiful Soup is used to scrape Stack Overflow content and subprocess for catching compiler errors.
 

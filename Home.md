@@ -1,31 +1,21 @@
-**Installation**
+**K-Means-IRIS**
 
-Rebound works on MacOS, Linux, and Windows, with binary downloads available for every release. You can also install it with pip:
+**Description**
+We classify the synthetic profiles of MG II k & h in our dataset (544005 profiles) using k-means analysis. We show the locations of the k-means for certain cluster numbers as well as the spectral profile for k-mean label corresponding to those location.
+
+**Installation**
+Works on MacOS, Linux, and Windows. You can also install it with pip:
 
 $ pip install pep8
 $ pip install autopep8
 
 Requires Python 3.0 or higher.
 
-Usage
-
-Running a file with rebound is just as easy as compiling it normally:
-
-$ rebound [file_path]
-
-This will execute the file, pull the error message, and let you browse related Stack Overflow questions and answers without leaving the terminal.
-
-Supported file types: Python, Node.js, Ruby, Golang, and Java.
+**Usage**
+U
 
 **Contributing**
-
 To make a contribution, submit a pull request.
 
-**Technologies**
-
-Rebound is written in Python and built on Urwid. Beautiful Soup is used to scrape Stack Overflow content and subprocess for catching compiler errors.
-
-Acknowledgements
-
-Special thanks to @rndusr for helping with the scrollbar.K-means IRIS
-1. 
+**Acknowledgement**
+Juan Martinez-Sykora, Alberto Sainz-Dalda

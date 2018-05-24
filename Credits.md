@@ -1,1 +1,1 @@
-If you would like to improve the code, your help is welcomed. To make a contribution, go to the right of the Branch menu, and click New pull request.
+Juan Martinez-Sykora, Alberto Sainz-Dalda

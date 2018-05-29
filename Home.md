@@ -12,4 +12,4 @@ Here are the links to the images:
 
 [[https://github.com/jamiehuang00/K-Means-IRIS/master/img//map_22.eps|alt=octocat]]
 
-![](file:///Users/huang/Desktop/map_2.eps)
+

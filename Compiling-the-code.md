@@ -22,5 +22,6 @@ ipython
 
 >>> cd ~/helita/helita/sim
 
->>>
+>>> from helita import kmeans as km
+
 >>> 

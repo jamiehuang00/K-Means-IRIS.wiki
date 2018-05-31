@@ -6,4 +6,4 @@ We classify the synthetic profiles of MG II k & h in our dataset (544005 profile
 
 ***
 
-[[https://github.com/jamiehuang00/K-Means-IRIS/blob/master/img/maps19.png|alt=maps19]]
+[[https://github.com/jamiehuang00/K-Means-IRIS/master/img/maps19.png|alt=maps19]]

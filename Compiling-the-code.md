@@ -7,21 +7,12 @@ ipython
 >>> 
 
 >>> import numpy as np
-
 >>> import matplotlib.pyplot as plt
-
 >>> from sklearn.cluster import KMeans
-
 >>> from sklearn.cluster import MiniBatchKMeans
-
 >>> import pickle
-
 >>> import imp
-
 >>> import helita
-
 >>> cd ~/helita/helita/sim
-
 >>>
-
 >>> 

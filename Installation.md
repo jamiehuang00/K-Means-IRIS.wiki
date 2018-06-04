@@ -4,4 +4,6 @@ Works on MacOS, Linux, and Windows.
 
 2) Clone the latest version of helita from Github: git clone https://github.com/jamiehuang00/K-Means-IRIS and download to desktop
 
+3) Use Terminal to compile the code
+
 Requires Python 3.0 or higher.

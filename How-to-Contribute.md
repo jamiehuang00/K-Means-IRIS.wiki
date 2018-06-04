@@ -1,1 +1,1 @@
-If you would like to improve the code, your help is welcomed. To make a contribution, go to the right of the Branch menu, select the master branch, and click New pull request.
+If you would like to improve the code or report a bug, your help is welcomed. To make a contribution, go to the right of the Branch menu, select the master branch, and click New pull request.
